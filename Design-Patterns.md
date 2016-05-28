@@ -1,5 +1,8 @@
-# Design-Patterns-CN
-My own examples of some of the design patterns
+# Design-Patterns-Java
+My own examples of some of the design patterns.
+About me: I am a software developer in a small company [ThinkWeb](http://www.thinkweb.bg/en/). I mostly work in PHP but in my free time i love programming in java (which is the language i first started OOP at university, and also took two courses of JAVA SE during my university years). I will continue contributing in open source just because i think it's important and personally i enjoy coding. The Design Patterns are very important for developing your programming and software architecture skills further).
+You can talk to me trough my [LinkedIn Account](https://mk.linkedin.com/in/hristinan) (if you want to). I would also recommend reading the wonderful book  "Design Patterns: Elements of Reusable Object-Oriented Software. 2".
+
 
 <em>Design Patterns</em> are used to make your code more flexible and maintainable and are general solutions to common problems.
 A pattern is a guideline for flexible and resilient code design.
