@@ -1,6 +1,6 @@
 # Design-Patterns-Java
 My own examples of some of the design patterns.
-About me: I am a software developer in a small company [ThinkWeb](http://www.thinkweb.bg/en/). I mostly work in PHP but in my free time i love programming in java (which is the language i first started OOP at university, and also took two courses of JAVA SE during my university years). I will continue contributing in open source just because i think it's important and personally i enjoy coding. The Design Patterns are very important for developing your programming and software architecture skills further).
+About me: I am a Java developer in Endava. I will continue contributing in open source just because i think it's important and personally i enjoy coding. The Design Patterns are very important for developing your programming and software architecture skills further).
 You can talk to me trough my [LinkedIn Account](https://mk.linkedin.com/in/hristinan) (if you want to). I would also recommend reading the wonderful book  "Design Patterns: Elements of Reusable Object-Oriented Software. 2".
 
 
@@ -40,3 +40,7 @@ The Iterator Pattern provides a way to access the elements of an aggregate objec
 #The Factory Method Pattern
 
 The Factory Method Pattern defines an interface for creating an object, but lets subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to subclasses.
+
+#Template Design Pattern
+
+Template method pattern is a behavioral design pattern that defines the program skeleton of an algorithm in an operation, defering some steps to subclasses.[1] It lets one redefine certain steps of an algorithm without changing the algorithm's structure.[2] - Definition taken from [Wikipedia](https://en.wikipedia.org/wiki/Template_method_pattern) (for this pattern)
