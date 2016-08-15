@@ -43,4 +43,4 @@ The Factory Method Pattern defines an interface for creating an object, but lets
 
 #Template Design Pattern
 
-Template method pattern is a behavioral design pattern that defines the program skeleton of an algorithm in an operation, defering some steps to subclasses.[1] It lets one redefine certain steps of an algorithm without changing the algorithm's structure.[2] - Definition taken from [Wikipedia](https://en.wikipedia.org/wiki/Template_method_pattern) (for this pattern)
+Template method pattern is a behavioral design pattern that defines the program skeleton of an algorithm in an operation, deferring some steps to subclasses.[1] It lets one redefine certain steps of an algorithm without changing the algorithm's structure.[2] - Definition taken from [Wikipedia](https://en.wikipedia.org/wiki/Template_method_pattern) (for this pattern)
